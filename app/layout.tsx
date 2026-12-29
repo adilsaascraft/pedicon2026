@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
 
   description:
-    "Official PEDICON 2026 certificate download portal. Access and download your Poster Presentation, Paper Presentation, and GMC certificates for the 75th Annual Conference of PEDICON, held in Ahmedabad, Gujarat, from 9–13 December 2026.",
+    "Official PEDICON 2026 certificate download portal. Access and download your Poster Presentation, Paper Presentation, and GMC certificates for the 57th Annual Conference of PEDICON, held in Indore, MP, from 18-20 December 2026.",
 
   applicationName: "PEDICON 2026 Certificate Portal",
 
@@ -34,14 +34,14 @@ export const metadata: Metadata = {
     "PEDICON 2026 certificates",
     "PEDICON certificate download",
     "PEDICON 2026 certificate download",
-    "PEDICON Ahmedabad 2026",
-    "75th Annual Conference PEDICON",
+    "PEDICON Indore 2026",
+    "57th Annual Conference PEDICON",
     "PEDICON poster presentation certificate",
     "PEDICON paper presentation certificate",
     "PEDICON GMC certificate",
     "medical conference certificates India",
     "official PEDICON certificate portal",
-    "PEDICON 2026 Ahmedabad Gujarat",
+    "PEDICON 2026 Indore MP",
   ],
 
   authors: [
@@ -70,7 +70,7 @@ export const metadata: Metadata = {
         url: "https://www.PEDICON2026.com/assets/images/banner-2.jpg",
         width: 1200,
         height: 630,
-        alt: "PEDICON 2026 - 75th Annual Conference",
+        alt: "PEDICON 2026 - 57th Annual Conference",
       },
     ],
   },

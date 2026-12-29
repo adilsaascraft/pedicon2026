@@ -307,7 +307,7 @@ export default function DelegateDashboardPage() {
             {/* Welcome information */}
             <div className="min-w-0">
               <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#e8c77b]">
-                PEDICON 2026 · 75th Annual Conference
+                PEDICON 2026 · 57th Annual Conference
               </p>
 
               <p className="mt-3 text-sm text-slate-300">
@@ -328,22 +328,22 @@ export default function DelegateDashboardPage() {
                 <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
                   <span className="inline-flex items-center gap-1.5">
                     <CalendarDays className="size-3.5 text-[#e8c77b]" />
-                    9–13 December 2026
+                    18–20 December 2026
                   </span>
 
                   <span className="inline-flex items-center gap-1.5">
                     <MapPin className="size-3.5 text-[#e8c77b]" />
-                    Ahmedabad, Gujarat
+                    Indore, MP
                   </span>
                 </div>
 
                 <p className="leading-5">
                   <span className="font-semibold text-white">Venue:</span>{" "}
-                  The Forum - Celebration and Convention, Ahmedabad
+                  Brilliant Convention Center , Indore , MP
                 </p>
 
                 <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-[11px] text-slate-400">
-                  <span>PCO: OrangeRose Consulting LLP</span>
+                  <span>PCO: Blueneck</span>
                   <a
                     href="mailto:PEDICON2026@gmail.com"
                     className="text-[#e8c77b] transition-colors hover:text-white"
