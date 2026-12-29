@@ -91,7 +91,7 @@ export async function sendOTPSMS({
 
   // Must match the approved DLT template exactly.
   const message =
-    `Login OTP for MP PEDICON 2026 2026 Registration is ${otp}. ` +
+    `Login OTP for MP PEDICON 2026 Registration is ${otp}. ` +
     "Do not share this OTP to anyone for security reasons. - SaaScraft Studio";
 
   const params = new URLSearchParams({

@@ -52,7 +52,7 @@ const COMING_SOON_CERTIFICATES = [
     icon: Trophy,
   },
   {
-    title: "Participated in MP PEDICON 2026 2026 National Quiz Competition",
+    title: "Participated in MP PEDICON 2026 National Quiz Competition",
     icon: Award,
   },
   {

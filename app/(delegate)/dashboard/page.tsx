@@ -204,7 +204,7 @@ export default function DelegateDashboardPage() {
 
           <div className="text-center">
             <p className="text-sm font-bold tracking-[0.12em] text-[#17243b]">
-              MP PEDICON 2026 2026
+              MP PEDICON 22026
             </p>
             <div className="mt-3 flex items-center gap-2 text-xs text-slate-500">
               <Loader2 className="size-3.5 animate-spin" />
@@ -307,7 +307,7 @@ export default function DelegateDashboardPage() {
             {/* Welcome information */}
             <div className="min-w-0">
               <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#e8c77b]">
-                MP PEDICON 2026 2026 · 57th Annual Conference
+                MP PEDICON 2026 · 57th Annual Conference
               </p>
 
               <p className="mt-3 text-sm text-slate-300">
@@ -319,7 +319,7 @@ export default function DelegateDashboardPage() {
               </h1>
 
               <p className="mt-2 max-w-xl text-[13px] leading-5 text-slate-300">
-                Your official MP PEDICON 2026 2026 certificates are available here.
+                Your official MP PEDICON 2026 certificates are available here.
                 View and download the certificates assigned to your registration.
               </p>
 

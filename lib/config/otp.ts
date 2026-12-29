@@ -1,6 +1,6 @@
 
 /**
- * MP PEDICON 2026 2026
+ * MP PEDICON 2026
  * Central OTP Configuration
  *
  * Keep all OTP-related limits and durations here.

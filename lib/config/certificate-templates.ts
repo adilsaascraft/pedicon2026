@@ -44,7 +44,7 @@ const CERTIFICATE_NAME: CertificateNamePosition = {
 };
 
 // ============================================================
-// MP PEDICON 2026 2026 CERTIFICATE PDF TEMPLATES — 2 CERTIFICATES
+// MP PEDICON 2026  CERTIFICATE PDF TEMPLATES — 2 CERTIFICATES
 // ============================================================
 
 export const CERTIFICATE_TEMPLATES: Record<

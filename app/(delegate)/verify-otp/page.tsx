@@ -328,7 +328,7 @@ function VerifyOtpContent() {
 
                 <div>
                   <p className="text-lg font-bold tracking-wide">
-                    MP PEDICON 2026 2026
+                    MP PEDICON 22026
                   </p>
 
                   <p className="text-xs font-medium tracking-[0.2em] text-slate-400">
@@ -352,7 +352,7 @@ function VerifyOtpContent() {
 
                 <p className="mt-4 max-w-sm text-sm leading-7 text-slate-300">
                   Verify your registered contact details to securely access
-                  your official MP PEDICON 2026 2026 certificates.
+                  your official MP PEDICON 2026 certificates.
                 </p>
               </div>
             </div>
@@ -390,7 +390,7 @@ function VerifyOtpContent() {
               </div>
 
               <div>
-                <p className="font-bold text-slate-900">MP PEDICON 2026 2026</p>
+                <p className="font-bold text-slate-900">MP PEDICON 2026</p>
 
                 <p className="text-[10px] font-semibold tracking-[0.18em] text-slate-500">
                   CERTIFICATE PORTAL
@@ -591,7 +591,7 @@ function VerifyOtpContent() {
               <div className="flex items-center justify-center gap-2 sm:justify-start">
                 <Award className="size-4 text-[#e4c47f]" />
                 <p className="text-sm font-semibold tracking-wide">
-                  MP PEDICON 2026 2026
+                  MP PEDICON 2026
                 </p>
               </div>
               <p className="mt-1 text-xs text-slate-400">

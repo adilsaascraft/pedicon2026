@@ -1,4 +1,4 @@
-# MP PEDICON 2026 2026 frontend implementation
+# MP PEDICON 2026  frontend implementation
 
 ## Frontend routes
 - `/login` — delegate email/mobile OTP login (existing page)
