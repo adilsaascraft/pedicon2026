@@ -37,7 +37,7 @@ export interface CertificateTemplateConfig {
 
 const CERTIFICATE_NAME: CertificateNamePosition = {
   centerX: 430,
-  y: 270,
+  y: 350,
   maxWidth: 480,
   fontSize: 20,
   minFontSize: 16,
