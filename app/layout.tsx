@@ -14,44 +14,44 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const siteUrl = "https://www.PEDICON2026.com";
+const siteUrl = "https://www.MP PEDICON 20262026.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
 
   title: {
-    default: "PEDICON 2026 | Official Certificate Download Portal",
-    template: "%s | PEDICON 2026",
+    default: "MP PEDICON 2026 2026 | Official Certificate Download Portal",
+    template: "%s | MP PEDICON 2026 2026",
   },
 
   description:
-    "Official PEDICON 2026 certificate download portal. Access and download your Poster Presentation, Paper Presentation, and GMC certificates for the 57th Annual Conference of PEDICON, held in Indore, MP, from 18-20 December 2026.",
+    "Official MP PEDICON 2026 2026 certificate download portal. Access and download your Poster Presentation, Paper Presentation, and GMC certificates for the 57th Annual Conference of MP PEDICON 2026, held in Indore, MP, from 18-20 December 2026.",
 
-  applicationName: "PEDICON 2026 Certificate Portal",
+  applicationName: "MP PEDICON 2026 2026 Certificate Portal",
 
   keywords: [
-    "PEDICON 2026",
-    "PEDICON 2026 certificates",
-    "PEDICON certificate download",
-    "PEDICON 2026 certificate download",
-    "PEDICON Indore 2026",
-    "57th Annual Conference PEDICON",
-    "PEDICON poster presentation certificate",
-    "PEDICON paper presentation certificate",
-    "PEDICON GMC certificate",
+    "MP PEDICON 2026 2026",
+    "MP PEDICON 2026 2026 certificates",
+    "MP PEDICON 2026 certificate download",
+    "MP PEDICON 2026 2026 certificate download",
+    "MP PEDICON 2026 Indore 2026",
+    "57th Annual Conference MP PEDICON 2026",
+    "MP PEDICON 2026 poster presentation certificate",
+    "MP PEDICON 2026 paper presentation certificate",
+    "MP PEDICON 2026 GMC certificate",
     "medical conference certificates India",
-    "official PEDICON certificate portal",
-    "PEDICON 2026 Indore MP",
+    "official MP PEDICON 2026 certificate portal",
+    "MP PEDICON 2026 2026 Indore MP",
   ],
 
   authors: [
     {
-      name: "PEDICON 2026 Organizing Committee",
+      name: "MP PEDICON 2026 2026 Organizing Committee",
     },
   ],
 
-  creator: "PEDICON 2026 Organizing Committee",
-  publisher: "PEDICON 2026",
+  creator: "MP PEDICON 2026 2026 Organizing Committee",
+  publisher: "MP PEDICON 2026 2026",
 
   alternates: {
     canonical: "/",
@@ -61,25 +61,25 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     url: siteUrl,
-    siteName: "PEDICON 2026",
-    title: "PEDICON 2026 | Official Certificate Download Portal",
+    siteName: "MP PEDICON 2026 2026",
+    title: "MP PEDICON 2026 2026 | Official Certificate Download Portal",
     description:
-      "Official portal to access and download PEDICON 2026 Poster Presentation, Paper Presentation, and GMC certificates.",
+      "Official portal to access and download MP PEDICON 2026 2026 Poster Presentation, Paper Presentation, and GMC certificates.",
     images: [
       {
-        url: "https://www.PEDICON2026.com/assets/images/banner-2.jpg",
+        url: "https://www.MP PEDICON 20262026.com/assets/images/banner-2.jpg",
         width: 1200,
         height: 630,
-        alt: "PEDICON 2026 - 57th Annual Conference",
+        alt: "MP PEDICON 2026 2026 - 57th Annual Conference",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "PEDICON 2026 | Certificate Download Portal",
+    title: "MP PEDICON 2026 2026 | Certificate Download Portal",
     description:
-      "Official PEDICON 2026 certificate download portal. Access your conference certificates online.",
+      "Official MP PEDICON 2026 2026 certificate download portal. Access your conference certificates online.",
     images: ["/assets/images/banner-2.jpg"],
   },
 

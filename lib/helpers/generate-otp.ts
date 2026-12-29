@@ -88,7 +88,7 @@ export function hashOTP(
 
   return createHmac("sha256", getOTPSecret())
     .update(
-      `PEDICON-2026:OTP:${normalizedIdentifier}:${otp}`
+      `MP PEDICON 2026-2026:OTP:${normalizedIdentifier}:${otp}`
     )
     .digest("hex");
 }

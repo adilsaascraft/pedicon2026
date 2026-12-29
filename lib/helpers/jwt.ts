@@ -8,8 +8,8 @@ import jwt, {
 // CONFIGURATION
 // ============================================================
 
-const JWT_ISSUER = "PEDICON-2026";
-const JWT_AUDIENCE = "PEDICON-2026-delegate";
+const JWT_ISSUER = "MP PEDICON 2026-2026";
+const JWT_AUDIENCE = "MP PEDICON 2026-2026-delegate";
 const JWT_ALGORITHM = "HS256";
 
 const DEFAULT_JWT_EXPIRY = "7d";

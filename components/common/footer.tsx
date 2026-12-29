@@ -98,7 +98,7 @@ export function AppFooter({
             <Award className="size-5 text-[#e4c47f]" />
 
             <p className="text-base font-extrabold tracking-wide">
-              PEDICON 2026
+              MP PEDICON 2026 2026
             </p>
           </div>
 
@@ -107,7 +107,7 @@ export function AppFooter({
           </p>
 
           <p className="mt-4 text-[10px] font-medium tracking-wide text-slate-500">
-            © 2026 PEDICON. All rights reserved.
+            © 2026 MP PEDICON 2026. All rights reserved.
           </p>
         </div>
       </div>

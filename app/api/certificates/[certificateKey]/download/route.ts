@@ -458,7 +458,7 @@ export async function GET(
     }
 
     // 9. Return generated PDF.
-    const safeFileName = `PEDICON-2026-${key}.pdf`;
+    const safeFileName = `MP PEDICON 2026-2026-${key}.pdf`;
 
     return new NextResponse(Buffer.from(pdfBytes), {
       status: 200,

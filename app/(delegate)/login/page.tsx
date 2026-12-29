@@ -201,7 +201,7 @@ export default function LoginPage() {
                   </div>
 
                   <div>
-                    <p className="text-lg font-bold tracking-wide">PEDICON 2026</p>
+                    <p className="text-lg font-bold tracking-wide">MP PEDICON 2026 2026</p>
                     <p className="text-xs font-medium tracking-[0.2em] text-slate-400">
                       CERTIFICATE PORTAL
                     </p>
@@ -222,7 +222,7 @@ export default function LoginPage() {
                   </h1>
 
                   <p className="mt-4 max-w-sm text-sm leading-7 text-slate-300">
-                    Access your official PEDICON 2026 certificates in one place.
+                    Access your official MP PEDICON 2026 2026 certificates in one place.
                     Sign in securely and download your certificates whenever you
                     need them.
                   </p>
@@ -265,7 +265,7 @@ export default function LoginPage() {
                 </div>
 
                 <div>
-                  <p className="font-bold text-slate-900">PEDICON 2026</p>
+                  <p className="font-bold text-slate-900">MP PEDICON 2026 2026</p>
                   <p className="text-[10px] font-semibold tracking-[0.18em] text-slate-500">
                     CERTIFICATE PORTAL
                   </p>
@@ -537,7 +537,7 @@ export default function LoginPage() {
 
       <div className="min-w-0">
         <p className="text-sm font-bold text-slate-900 sm:text-base">
-          Looking for your PEDICON 2026 certificate?
+          Looking for your MP PEDICON 2026 2026 certificate?
         </p>
 
         <p className="mt-1 text-xs font-medium leading-5 text-slate-600 sm:text-sm">
@@ -572,7 +572,7 @@ export default function LoginPage() {
         <div className="flex items-center gap-2 text-[#e8c77b]">
           <Award className="size-5" />
           <span className="text-[11px] font-bold uppercase tracking-[0.2em]">
-            PEDICON 2026
+            MP PEDICON 2026 2026
           </span>
         </div>
 
@@ -632,9 +632,9 @@ export default function LoginPage() {
               icon: Gavel,
             },
             {
-              title: "PEDICON 2026 National Quiz Competition",
+              title: "MP PEDICON 2026 2026 National Quiz Competition",
               description:
-                "Certificate acknowledging participation in the PEDICON 2026 National Quiz Competition.",
+                "Certificate acknowledging participation in the MP PEDICON 2026 2026 National Quiz Competition.",
               icon: Trophy,
             },
             {

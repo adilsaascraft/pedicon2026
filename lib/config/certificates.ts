@@ -1,6 +1,6 @@
 
 /**
- * PEDICON 2026
+ * MP PEDICON 2026 2026
  * Central Certificate Configuration
  *
  * Add new certificate categories here.
@@ -31,7 +31,7 @@ export const CERTIFICATES: readonly CertificateConfig[] = [
     key: "delegateCertificate",
     fileName: "delegateCertificate.pdf",
     name: "Delegate Certificate",
-    description: "Certificate for delegate participation at PEDICON 2026.",
+    description: "Certificate for delegate participation at MP PEDICON 2026 2026.",
     requiresPaperTitle: false,
     titleLabel: undefined,
     titlePlaceholder: undefined,
@@ -40,7 +40,7 @@ export const CERTIFICATES: readonly CertificateConfig[] = [
     key: "facultyCertificate",
     fileName: "facultyCertificate.pdf",
     name: "Faculty Certificate",
-    description: "Certificate for faculty participation at PEDICON 2026.",
+    description: "Certificate for faculty participation at MP PEDICON 2026 2026.",
     requiresPaperTitle: false,
     titleLabel: undefined,
     titlePlaceholder: undefined,

@@ -353,7 +353,7 @@ export function AdminDashboard() {
 
             <div>
               <p className="text-base font-extrabold tracking-wide text-[#142139]">
-                PEDICON 2026
+                MP PEDICON 2026 2026
               </p>
               <p className="mt-0.5 text-[10px] font-bold tracking-[0.24em] text-[#b98a3f]">
                 ADMIN CONSOLE

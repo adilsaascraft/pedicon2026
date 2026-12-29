@@ -1,4 +1,4 @@
-const ADMIN_KEY = "PEDICON_admin_key";
+const ADMIN_KEY = "MP PEDICON 2026_admin_key";
 
 export function getAdminKey() {
   if (typeof window === "undefined") return null;
