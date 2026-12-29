@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const siteUrl = "https://www.MP PEDICON 20262026.com";
+const siteUrl = "https://mppedicon2026.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
